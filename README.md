@@ -12,5 +12,7 @@ visitor information. It is meant to be opened by scanning a QR code.
 - `katyayani-qr.png` — the QR code on its own
 - `katyayani-qr-card.png` — a printable card with the QR code
 
-The QR codes currently point to https://claude.ai/artifact/4An9CL4XYzFpURWqMNRs5D.
-If you host the page somewhere else (for example GitHub Pages), regenerate them with the new link.
+The QR codes point to the GitHub Pages site: https://vvikunth-afk.github.io/kathyayni-mandir-web-page/
+To turn it on: repository Settings → Pages → Deploy from a branch → `main`, folder `/ (root)`.
+
+The story of the gopis' vow follows the Sanskrit verses of Srimad Bhagavatam 10.22; English renderings are made from those verses.
